@@ -1,6 +1,10 @@
 {
   "name": "xmdeck",
   "version": "0.1.3",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PrivateiFox/XMDeck.git"
+  },
   "description": "Sony WH/WF-1000XM headphones control and monitoring for Steam Deck",
   "type": "module",
   "scripts": {
