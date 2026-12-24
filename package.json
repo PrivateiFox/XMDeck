@@ -41,5 +41,10 @@
         "react-dom"
       ]
     }
+  },
+  "overrides": {
+    "@decky/rollup": {
+      "@rollup/plugin-commonjs": "29.1.2"
+    }
   }
 }
